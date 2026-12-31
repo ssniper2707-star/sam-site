@@ -1,0 +1,1 @@
+Coloque aqui a trilha.mp3 do Sam. Depois ajuste drop_s em public/config.json e rode npm run build.

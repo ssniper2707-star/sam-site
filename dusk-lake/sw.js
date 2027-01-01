@@ -1,5 +1,5 @@
 // Guarda do Dusk Lake: com internet vale sempre o site; sem internet, o que já foi baixado.
-const C='dusk-fe204d882a';
+const C='dusk-450106aa2d';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const k=(await caches.keys()).filter(n=>n.startsWith('dusk-')&&n!==C);
  // fica só a guarda anterior, para quem ainda está com a versão velha aberta

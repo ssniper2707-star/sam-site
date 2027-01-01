@@ -1,9 +1,11 @@
 {
- "drop_s": 15.0,
- "bpm": 102,
+ "drop_s": 1.64,
+ "bpm": 86.67,
  "voltas_para_o_drop": 4,
  "kiwify_url": "https://pay.kiwify.com.br/r6QG11k",
  "parcela": "ou em até 12x de R$ 2.068,36 no cartão",
  "whatsapp": "",
- "laco_fim_s": 44.108
+ "laco_ini_s": 7.4,
+ "laco_fim_s": 30.93846,
+ "volume": 0.74
 }

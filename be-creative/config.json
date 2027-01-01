@@ -1,5 +1,4 @@
 {
- "_leia": "drop_s = segundo da trilha em que o drop entra (audio/trilha.mp3). kiwify_url e parcela ficam null até o Sam passar os valores da Kiwify. whatsapp = número com DDI, o mesmo WA_NUM do site; vazio, os botões abrem o Instagram do Sam, como no site.",
  "drop_s": 30.0,
  "bpm": 88,
  "voltas_para_o_drop": 4,
